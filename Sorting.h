@@ -1,2 +1,3 @@
 #pragma once
-double Max_arr(const double arr[], int size);
+#include<vector>
+double Max_arr(std::vector<double> shapes, int size);

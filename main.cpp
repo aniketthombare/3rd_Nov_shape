@@ -1,4 +1,5 @@
 #include <iostream>
+#include<vector>
 #include "Shapes.h"
 #include "Sorting.h"
 #include "Searching.h"
@@ -48,13 +49,15 @@ int main() {
     std::cout << "\n Sorting and Searching \n";
 
     // Example array of shape areas
-    double areas[];
+    
+    std::vector<double> areas;
     std::cout << "Enter three shape areas: ";
-    std::cin >> std::areas[0] >> std::areas[1] >> std::areas[2];
+    std::cin >> areas[0] >> areas[1] >> areas[2];
 
     std::cout << "Maximum area is: " << Max_arr(areas, 3) << std::endl;
 
-    int shapes[] = { 1, 2, 3 }; // 1=Circle, 2=Triangle, 3=Rectangle
+    
+	std::vector<int> shapes = { 1,2,3 };
     int target;
     std::cout << "Enter shape number to search (1-3): ";
     std::cin >> target;

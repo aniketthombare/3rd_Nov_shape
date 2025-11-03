@@ -31,9 +31,9 @@ class Circle {
 private:
     double radius;
 public:
-    Circle() = default;
-    explicit Circle(double r);
-    double circArea() const;
+    
+    Circle(double r);
+    double circArea();
 };
 
 class Rectangle {

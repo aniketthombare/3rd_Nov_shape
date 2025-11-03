@@ -1,2 +1,3 @@
 #pragma once
-int searchArr(const int arr[], int sz, int tgt);
+#include <vector>
+int searchArr(std::vector<int> arr, int sz, int tgt);
